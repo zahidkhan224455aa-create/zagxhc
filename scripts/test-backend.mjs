@@ -2,12 +2,12 @@
 // Run with: npm test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createApp } from '../server/app.js';
+import { createServer } from '../server/app.js';
 
 async function startServer() {
   // No AI_API_KEY → deterministic demo mode.
   const env = { NODE_ENV: 'test' };
-  const server = createApp({ env });
+  const server = createServer({ env });
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const { port } = server.address();
   const base = `http://127.0.0.1:${port}`;
