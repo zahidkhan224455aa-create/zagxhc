@@ -34,7 +34,7 @@ export const SECURITY_HEADERS = {
 
 export function applySecurityHeaders(headers) {
   for (const [key, value] of Object.entries(SECURITY_HEADERS)) {
-    headers.set(key, value);
+    headers.setHeader(key, value);
   }
 }
 
