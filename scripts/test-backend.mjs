@@ -8,9 +8,9 @@ async function startServer() {
   // No AI_API_KEY → deterministic demo mode.
   const env = { NODE_ENV: 'test' };
   const server = createServer({ env });
-  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  await new Promise((resolve) => server.listen(0, '0.0.0.0', resolve));
   const { port } = server.address();
-  const base = `http://127.0.0.1:${port}`;
+  const base = `http://0.0.0.0:${port}`;
   return { server, base };
 }
 
