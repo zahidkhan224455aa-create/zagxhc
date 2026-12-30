@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bakhte AI logo">
+  <defs>
+    <linearGradient id="bakhte-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6c5ce7"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bakhte-bg)"/>
+  <path d="M31 11c2.1 10.4 7.2 15.5 17.6 17.6C38.2 30.7 33.1 35.8 31 46.2 28.9 35.8 23.8 30.7 13.4 28.6 23.8 26.5 28.9 21.4 31 11Z" fill="#ffffff"/>
+  <circle cx="47" cy="16.5" r="3.4" fill="#ffffff" opacity="0.92"/>
+  <circle cx="17" cy="46" r="2.3" fill="#ffffff" opacity="0.72"/>
+</svg>
